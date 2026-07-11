@@ -1,0 +1,6 @@
+{
+  "name": "Kéo Co Kiến Thức",
+  "description": "Trò chơi kéo co kiến thức kịch tính giữa hai đội Xanh và Đỏ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
